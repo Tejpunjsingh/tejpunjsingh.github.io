@@ -1,0 +1,476 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tejpunj Singh — Computer Science student exploring software development and Artificial Intelligence.">
+  <title>Tejpunj Singh | Developer Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a href="#home" class="logo">Tej&nbsp;Punj&nbsp;Singh<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact" class="nav-contact">Contact ↗</a>
+      <a href="#certifications">Certifications</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+      <div class="hero-glow"></div>
+
+      <div class="hero-content">
+
+        <div class="status-label">
+          <span class="status-dot"></span>
+          STUDENT • DEVELOPER IN PROGRESS
+        </div>
+
+        <p class="eyebrow">HELLO, WORLD! I'M</p>
+
+        <h1>Tejpunj<br><span>Singh.</span></h1>
+
+        <div class="hero-role">
+          <span class="role-static">I'M EXPLORING</span>
+          <span id="typingText">Software Development</span>
+          <span class="typing-cursor">|</span>
+        </div>
+
+        <p class="hero-description">
+          A Computer Science and Engineering student specializing in
+          Artificial Intelligence and Machine Learning. I enjoy learning
+          new technologies, building projects and turning ideas into reality.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            Explore My Work <span>↗</span>
+          </a>
+          <a href="#about" class="btn btn-secondary">About Me</a>
+        </div>
+
+        <!-- SOCIAL LINKS -->
+        <div class="social-links">
+
+          <a href="https://github.com/Tejpunjsingh"
+             target="_blank" rel="noopener noreferrer"
+             class="social-icon" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.5-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 .1.9 2.14 3.7 1.52.1-.73.4-1.23.7-1.51-2.5-.29-5.12-1.25-5.12-5.56 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.13-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.69.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/>
+            </svg>
+          </a>
+
+          <a href="https://www.linkedin.com/"
+             target="_blank" rel="noopener noreferrer"
+             class="social-icon linkedin" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.45H4.98V9h2.95v9.45ZM6.45 7.71a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12 10.74H15.5v-4.6c0-1.1-.02-2.52-1.54-2.52-1.54 0-1.78 1.2-1.78 2.44v4.68H9.23V9h2.83v1.29h.04c.4-.74 1.36-1.52 2.8-1.52 3 0 3.55 1.97 3.55 4.53v5.15Z"/>
+            </svg>
+          </a>
+
+          <a href="https://x.com/tejpunjsingh"
+             target="_blank" rel="noopener noreferrer"
+             class="social-icon" aria-label="X Twitter">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.6 22H2.5l7.3-8.4L2 2h6.5l4.5 6.7L18.9 2Zm-1.1 18h1.7L7.4 3.9H5.6L17.8 20Z"/>
+            </svg>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- PROFILE PHOTO: RIGHT SIDE -->
+      <div class="hero-visual">
+        <div class="hero-photo-wrap">
+          <img
+  src="./image/profile-dark.png"
+  onerror="this.onerror=null; this.src='./profile-dark.png';"
+  alt="Tejpunj Singh"
+  class="hero-photo"
+>
+        
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+
+      <div class="section-heading">
+        <p class="section-kicker">GET TO KNOW ME</p>
+        <h2>About <span>Me.</span></h2>
+      </div>
+
+      <div class="about-grid">
+
+        <div class="about-main">
+          <p class="about-lead">
+            I'm a student who believes that every great developer starts
+            with curiosity and a willingness to learn.
+          </p>
+
+          <p>
+            Hello! I'm Tejpunj Singh, a Computer Science and Engineering
+            student specializing in Artificial Intelligence and Machine
+            Learning at Chandigarh University Uttar Pradesh. I'm interested
+            in software development, programming and exploring how AI can
+            help solve real-world problems.
+          </p>
+
+          <p>
+            Currently, I'm strengthening my programming fundamentals,
+            exploring web technologies and building hands-on projects.
+            I believe in learning by doing, staying consistent and improving
+            with every challenge. My goal is to become a skilled developer
+            and create useful technology through creativity and hard work.
+          </p>
+
+          <a href="#journey" class="text-link">
+            Explore my learning journey <span>↗</span>
+          </a>
+        </div>
+
+        <div class="about-side">
+
+          <div class="info-card">
+            <span class="info-number">01</span>
+            <h3>Curiosity</h3>
+            <p>Always exploring how things work and discovering new ideas.</p>
+          </div>
+
+          <div class="info-card">
+            <span class="info-number">02</span>
+            <h3>Consistency</h3>
+            <p>Learning step by step and making progress through practice.</p>
+          </div>
+
+          <div class="info-card">
+            <span class="info-number">03</span>
+            <h3>Creativity</h3>
+            <p>Turning concepts and ideas into practical projects.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="section education-section" id="education">
+
+      <div class="section-heading">
+        <p class="section-kicker">MY ACADEMIC BACKGROUND</p>
+        <h2>Education<span>.</span></h2>
+      </div>
+
+      <article class="education-card">
+        <div class="education-year">2026 — Present</div>
+
+        <div>
+          <span class="card-label">UNDERGRADUATE DEGREE</span>
+          <h3>Bachelor of Technology (B.Tech)</h3>
+          <p class="education-speciality">
+            Computer Science & Engineering — AI & ML
+          </p>
+          <p class="muted">Chandigarh University Uttar Pradesh</p>
+        </div>
+
+        <span class="education-mark">01</span>
+      </article>
+
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section skills-section" id="skills">
+
+      <div class="section-heading">
+        <p class="section-kicker">WHAT I'M LEARNING</p>
+        <h2>Skills & <span>Technologies.</span></h2>
+        <p class="section-intro">
+          My current learning toolkit. I'm building these skills through
+          practice, coursework and personal projects.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+
+        <article class="skill-card">
+          <span class="skill-symbol">C</span>
+          <h3>C Programming</h3>
+          <p>Learning fundamentals and problem-solving.</p>
+          <span class="skill-status">LEARNING</span>
+        </article>
+
+        <article class="skill-card">
+          <span class="skill-symbol">C++</span>
+          <h3>C++</h3>
+          <p>Planned next step in my programming journey.</p>
+          <span class="skill-status upcoming">UPCOMING</span>
+        </article>
+
+        <article class="skill-card">
+          <span class="skill-symbol">Py</span>
+          <h3>Python</h3>
+          <p>Interested in programming and AI applications.</p>
+          <span class="skill-status upcoming">LEARNING</span>
+        </article>
+
+        <article class="skill-card">
+          <span class="skill-symbol">JS</span>
+          <h3>JavaScript</h3>
+          <p>Exploring interactive web development.</p>
+          <span class="skill-status exploring">EXPLORING</span>
+        </article>
+
+        <article class="skill-card">
+          <span class="skill-symbol">H/C</span>
+          <h3>HTML & CSS</h3>
+          <p>Practicing website structure and styling.</p>
+          <span class="skill-status">PRACTICING</span>
+        </article>
+
+        <article class="skill-card">
+          <span class="skill-symbol">Git</span>
+          <h3>Git & GitHub</h3>
+          <p>Exploring version control and open-source work.</p>
+          <span class="skill-status exploring">EXPLORING</span>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section projects-section" id="projects">
+
+      <div class="section-heading">
+        <p class="section-kicker">THINGS I'VE BUILT</p>
+        <h2>Featured <span>Projects.</span></h2>
+        <p class="section-intro">
+          A selection of my learning projects and experiments.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-index">PROJECT 01</span>
+            <span class="project-arrow">↗</span>
+          </div>
+          <div class="project-icon">🌸</div>
+          <h3>Rashika Beauty Parlour</h3>
+          <p>
+            A website project created for a beauty parlour, presenting
+            services and providing visitors with a way to get in touch.
+          </p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>Web Design</span>
+          </div>
+          <div class="project-actions">
+  <a href="https://github.com/Tejpunjsingh/my-project"
+     target="_blank" rel="noopener noreferrer" class="project-link">
+    GitHub ↗
+  </a>
+
+  <a href="https://tejpunjsingh.github.io/my-project/"
+     target="_blank" rel="noopener noreferrer" class="project-link">
+    Live Demo ↗
+  </a>
+</div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-index">PROJECT 02</span>
+            <span class="project-arrow">↗</span>
+          </div>
+         
+          <div class="project-icon">🏎️</div>
+          <h3>TURBO RACE</h3>
+          <p>
+            An interactive racing game project built to explore
+            web development, JavaScript and engaging gameplay.
+          </p>
+          <div class="project-tags">
+            <span>JavaScript</span><span>HTML</span><span>CSS</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/Tejpunjsingh/TURBO-RACE"
+               target="_blank" rel="noopener noreferrer" class="project-link">
+              GitHub ↗
+            </a>
+            <a href="https://tejpunjsingh.github.io/TURBO-RACE/"
+               target="_blank" rel="noopener noreferrer" class="project-link">
+              Live Demo ↗
+            </a>
+          </div>
+        </article>
+
+<article class="project-card">
+  <div class="project-top">
+    <span class="project-index">PROJECT 03</span>
+    <span class="project-arrow">↗</span>
+  </div>
+
+  <div class="project-icon">🌿</div>
+  <h3>NatureBuddy AI</h3>
+
+  <p>
+    An AI-powered nature companion project designed to encourage
+    outdoor exploration, nature discovery and interactive learning.
+  </p>
+
+  <div class="project-tags">
+    <span>JavaScript</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>AI</span>
+  </div>
+
+  <div class="project-actions">
+    <a href="https://github.com/Tejpunjsingh/Nature-Buddy-AI-"
+       target="_blank" rel="noopener noreferrer" class="project-link">
+      GitHub ↗
+    </a>
+
+    <a href="https://tejpunjsingh.github.io/Nature-Buddy-AI-/"
+       target="_blank" rel="noopener noreferrer" class="project-link">
+      Live Demo ↗
+    </a>
+  </div>
+</article>
+
+
+      </div>
+    </section>
+
+    <!-- JOURNEY SECTION -->
+    <section class="section journey-section" id="journey">
+
+      <div class="section-heading">
+        <p class="section-kicker">GROWING ONE STEP AT A TIME</p>
+        <h2>My Learning <span>Journey.</span></h2>
+        <p class="section-intro">
+          I'm at the beginning of my technology journey, focused on
+          building strong fundamentals and learning through practice.
+        </p>
+      </div>
+
+      <div class="journey-list">
+
+        <div class="journey-item">
+          <span class="journey-dot"></span>
+          <div>
+            <span class="journey-label">CURRENT FOCUS</span>
+            <h3>Building Programming Fundamentals</h3>
+            <p>Practicing C programming, logic building and problem-solving.</p>
+          </div>
+        </div>
+
+        <div class="journey-item">
+          <span class="journey-dot"></span>
+          <div>
+            <span class="journey-label">EXPLORING</span>
+            <h3>Web Development</h3>
+            <p>Learning how websites are structured, styled and made interactive.</p>
+          </div>
+        </div>
+
+        <div class="journey-item">
+          <span class="journey-dot"></span>
+          <div>
+            <span class="journey-label">FUTURE GOAL</span>
+            <h3>Software Development & AI/ML</h3>
+            <p>Working towards stronger skills and more meaningful projects.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section certifications-section" id="certifications">
+  <div class="section-heading">
+    <p class="section-kicker">MY ACHIEVEMENTS</p>
+    <h2>My <span>Certifications</span></h2>
+    <p class="section-intro">
+      Professional certifications and learning achievements.
+    </p>
+  </div>
+
+  <div class="cert-filters">
+    <button class="filter-btn is-active" data-filter="all">All (4)</button>
+    <button class="filter-btn" data-filter="cloud">Cloud</button>
+    <button class="filter-btn" data-filter="algorithms">Algorithms</button>
+    <button class="filter-btn" data-filter="design">Design Thinking</button>
+    <button class="filter-btn" data-filter="research">Research</button>
+  </div>
+
+  <div class="cert-grid" id="certGrid"></div>
+</section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+
+      <div class="contact-panel">
+        <p class="section-kicker">HAVE AN IDEA OR JUST WANT TO CONNECT?</p>
+
+        <h2>Let's build something<br><span>meaningful.</span></h2>
+
+        <p>
+          I'm always interested in learning, sharing ideas and connecting
+          with people who enjoy technology.
+        </p>
+
+        <div class="contact-actions">
+          <a href="https://github.com/Tejpunjsingh"
+             target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Find me on GitHub ↗
+          </a>
+
+          <a href="https://www.linkedin.com/"
+             target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            Connect on LinkedIn ↗
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#home" class="logo">TEJ PUNJ SINGH<span>.</span></a>
+    <p>Designed & built by Tejpunj Singh.</p>
+    <p class="footer-copy">
+      © <span id="year"></span> All rights reserved.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
